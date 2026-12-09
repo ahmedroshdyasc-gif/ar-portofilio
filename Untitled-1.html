@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed Roshdy (AR) | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Cairo', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 selection:bg-emerald-500 selection:text-slate-950">
+
+    <!-- 1. الشريط العلوي (Navbar) -->
+    <nav class="fixed w-full top-0 z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-black tracking-wider text-emerald-400">AR<span class="text-white">.</span></a>
+            <div class="hidden md:flex gap-8 text-sm font-semibold text-slate-300">
+                <a href="#home" class="hover:text-emerald-400 transition">الرئيسية</a>
+                <a href="#skills" class="hover:text-emerald-400 transition">مهاراتي</a>
+                <a href="#projects" class="hover:text-emerald-400 transition">أعمالي</a>
+                <a href="#contact" class="hover:text-emerald-400 transition">تواصل معي</a>
+            </div>
+            <a href="https://wa.me/201064141008" target="_blank" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-5 py-2 rounded-full text-sm transition">
+                تواصل واتساب
+            </a>
+        </div>
+    </nav>
+
+    <!-- 2. الواجهة الرئيسية (Hero Section) -->
+    <section id="home" class="pt-36 pb-20 px-6 max-w-6xl mx-auto flex flex-col items-center text-center">
+        <span class="bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-4 py-1.5 rounded-full text-xs font-bold mb-6">
+            متاح للعمل الحر والمشاريع الجديدة 🚀
+        </span>
+        <h1 class="text-4xl md:text-6xl font-black leading-tight mb-6">
+            أهلاً، أنا <span class="text-transparent bg-clip-text bg-gradient-to-l from-emerald-400 to-cyan-400">أحمد رشدي</span><br>
+            مطور ويب، مصمم جرافيك ومونتير
+        </h1>
+        <p class="text-slate-400 text-lg max-w-2xl mb-10 leading-relaxed">
+            أساعد الشركات وصنّاع المحتوى على بناء حضور رقمي قوي من خلال مواقع ويب عصرية، تصميمات سوشيال ميديا جذابة، ومونتاج احترافي يرفع التفاعل.
+        </p>
+        <div class="flex flex-wrap gap-4 justify-center">
+            <a href="#projects" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-8 py-3.5 rounded-xl transition shadow-lg shadow-emerald-500/20">
+                استكشف أعمالي
+            </a>
+            <a href="https://www.facebook.com/ARoshdy777" target="_blank" class="bg-slate-900 hover:bg-slate-800 border border-slate-700 text-white font-bold px-8 py-3.5 rounded-xl transition">
+                حسابي على فيسبوك
+            </a>
+        </div>
+    </section>
+
+    <!-- 3. قسم المهارات (Skills) -->
+    <section id="skills" class="py-20 px-6 bg-slate-900/50 border-y border-slate-800/60">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-14">
+                <h2 class="text-3xl font-black mb-3">المهارات والخدمات</h2>
+                <p class="text-slate-400">حلول رقمية متكاملة تحت سقف واحد</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- كارت البرمجة -->
+                <div class="bg-slate-900 border border-slate-800 p-8 rounded-2xl hover:border-emerald-500/50 transition group">
+                    <div class="w-12 h-12 bg-emerald-500/10 text-emerald-400 rounded-xl flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition">
+                        💻
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">تطوير المواقع (Web Dev)</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        بناء مواقع تعريفية وصفحات هبوط (Landing Pages) سريعة ومتجاوبة مع جميع الشاشات بأحدث التقنيات.
+                    </p>
+                    <div class="flex flex-wrap gap-2 text-xs font-semibold text-emerald-400">
+                        <span class="bg-slate-950 px-3 py-1 rounded-md">HTML5</span>
+                        <span class="bg-slate-950 px-3 py-1 rounded-md">CSS3</span>
+                        <span class="bg-slate-950 px-3 py-1 rounded-md">JavaScript</span>
+                    </div>
+                </div>
+
+                <!-- كارت التصميم -->
+                <div class="bg-slate-900 border border-slate-800 p-8 rounded-2xl hover:border-cyan-500/50 transition group">
+                    <div class="w-12 h-12 bg-cyan-500/10 text-cyan-400 rounded-xl flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition">
+                        🎨
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">التصميم الجرافيكي</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        تصميم بوستات السوشيال ميديا، الإعلانات التجارية، والتصميمات الرياضية بأسلوب بصري يلفت الانتباه.
+                    </p>
+                    <div class="flex flex-wrap gap-2 text-xs font-semibold text-cyan-400">
+                        <span class="bg-slate-950 px-3 py-1 rounded-md">Photoshop</span>
+                        <span class="bg-slate-950 px-3 py-1 rounded-md">Photopea</span>
+                        <span class="bg-slate-950 px-3 py-1 rounded-md">Social Media</span>
+                    </div>
+                </div>
+
+                <!-- كارت المونتاج -->
+                <div class="bg-slate-900 border border-slate-800 p-8 rounded-2xl hover:border-purple-500/50 transition group">
+                    <div class="w-12 h-12 bg-purple-500/10 text-purple-400 rounded-xl flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition">
+                        🎬
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">مونتاج الفيديو</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        تحرير فيديوهات Reels و TikTok و YouTube Shorts مع مؤثرات بصرية وصوتية احترافية تحافظ على المشاهد.
+                    </p>
+                    <div class="flex flex-wrap gap-2 text-xs font-semibold text-purple-400">
+                        <span class="bg-slate-950 px-3 py-1 rounded-md">CapCut Pro</span>
+                        <span class="bg-slate-950 px-3 py-1 rounded-md">DaVinci Resolve</span>
+                        <span class="bg-slate-950 px-3 py-1 rounded-md">Reels</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. قسم المشاريع (Projects) -->
+    <section id="projects" class="py-20 px-6 max-w-6xl mx-auto">
+        <div class="text-center mb-14">
+            <h2 class="text-3xl font-black mb-3">أحدث المشاريع</h2>
+            <p class="text-slate-400">نماذج من أعمالي في البرمجة والتصميم</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden group">
+                <div class="h-48 bg-gradient-to-tr from-emerald-900 to-slate-800 flex items-center justify-center text-4xl font-black text-emerald-400/40 group-hover:scale-105 transition duration-500">
+                    WEB PROJECT
+                </div>
+                <div class="p-6">
+                    <span class="text-xs text-emerald-400 font-bold">تطوير مواقع</span>
+                    <h3 class="text-xl font-bold mt-1 mb-2">موقع تعريفي لعيادة طبية</h3>
+                    <p class="text-slate-400 text-sm mb-4">تصميم وتطوير صفحة هبوط متكاملة لحجز المواعيد وعرض الخدمات الطبية بتجاوب كامل مع الموبايل.</p>
+                    <a href="https://wa.me/201064141008?text=مرحباً%20أحمد،%20مهتم%20بتصميم%20موقع%20مشابه" target="_blank" class="text-sm font-bold text-white hover:text-emerald-400 transition">اطلب مشروع مشابه ←</a>
+                </div>
+            </div>
+
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden group">
+                <div class="h-48 bg-gradient-to-tr from-cyan-900 to-slate-800 flex items-center justify-center text-4xl font-black text-cyan-400/40 group-hover:scale-105 transition duration-500">
+                    SPORTS DESIGN
+                </div>
+                <div class="p-6">
+                    <span class="text-xs text-cyan-400 font-bold">تصميم جرافيك</span>
+                    <h3 class="text-xl font-bold mt-1 mb-2">تصميمات مباريات وكروت لاعبين</h3>
+                    <p class="text-slate-400 text-sm mb-4">سلسلة تصميمات رياضية احترافية لصفحات كرة القدم باستخدام تقنيات الدمج والإضاءة.</p>
+                    <a href="https://www.facebook.com/ARoshdy777" target="_blank" class="text-sm font-bold text-white hover:text-cyan-400 transition">شاهد المزيد على فيسبوك ←</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. قسم التواصل (Contact) -->
+    <section id="contact" class="py-20 px-6 bg-slate-900/50 border-t border-slate-800">
+        <div class="max-w-xl mx-auto text-center">
+            <h2 class="text-3xl font-black mb-3">جاهز نبدأ مشروعك؟</h2>
+            <p class="text-slate-400 mb-6">اكتب تفاصيل فكرتك وهتتحول مباشرة لرسالة واتساب عندي</p>
+
+            <!-- أزرار التواصل المباشر -->
+            <div class="flex flex-wrap justify-center gap-4 mb-8">
+                <a href="https://wa.me/201064141008" target="_blank" class="bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500 hover:text-slate-950 font-bold px-5 py-2.5 rounded-xl text-sm transition" dir="ltr">
+                    WhatsApp: 01064141008
+                </a>
+                <a href="https://www.facebook.com/ARoshdy777" target="_blank" class="bg-blue-500/10 border border-blue-500/30 text-blue-400 hover:bg-blue-500 hover:text-white font-bold px-5 py-2.5 rounded-xl text-sm transition">
+                    Facebook: ARoshdy777
+                </a>
+            </div>
+            
+            <form onsubmit="sendToWhatsApp(event)" class="space-y-4 text-right">
+                <input id="clientName" type="text" required placeholder="الاسم بالكامل" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-emerald-500">
+                <input id="serviceType" type="text" required placeholder="نوع الخدمة (موقع / تصميم / مونتاج)" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-emerald-500">
+                <textarea id="projectDetails" rows="4" required placeholder="تفاصيل المشروع..." class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-emerald-500"></textarea>
+                <button type="submit" class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold py-3.5 rounded-xl transition">
+                    إرسال عبر واتساب مباشرة
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer class="py-8 text-center text-slate-500 text-sm border-t border-slate-900">
+        <div class="flex justify-center gap-6 mb-3 font-semibold text-slate-400">
+            <a href="https://www.facebook.com/ARoshdy777" target="_blank" class="hover:text-emerald-400 transition">Facebook</a>
+            <span>•</span>
+            <a href="https://wa.me/201064141008" target="_blank" class="hover:text-emerald-400 transition">WhatsApp</a>
+        </div>
+        جميع الحقوق محفوظة © 2026 | تم التطوير بواسطة أحمد رشدي (AR)
+    </footer>
+
+    <!-- كود JavaScript لتحويل الفورم إلى رسالة واتساب -->
+    <script>
+        function sendToWhatsApp(e) {
+            e.preventDefault();
+            const name = document.getElementById('clientName').value;
+            const service = document.getElementById('serviceType').value;
+            const details = document.getElementById('projectDetails').value;
+            const message = `أهلاً يا أحمد، أنا ${name}%0Aنوع الخدمة: ${service}%0Aالتفاصيل: ${details}`;
+            window.open(`https://wa.me/201064141008?text=${message}`, '_blank');
+        }
+    </script>
+
+</body>
+</html>
